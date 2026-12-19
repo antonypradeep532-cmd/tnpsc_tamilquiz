@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TNPSC Indian Polity Bilingual Quiz (Q1–Q770) • இந்திய அரசியல்</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans Tamil', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .option-btn.selected {
+      background-color: #dbeafe;
+      border-color: #1e3a8a;
+      font-weight: 600;
+    }
+    .option-btn.correct {
+      background-color: #dcfce7 !important;
+      border-color: #16a34a !important;
+      color: #14532d !important;
+      font-weight: 700;
+    }
+    .option-btn.wrong {
+      background-color: #fee2e2 !important;
+      border-color: #dc2626 !important;
+      color: #7f1d1d !important;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen flex flex-col">
+
+  <!-- Top Header -->
+  <header class="bg-gradient-to-r from-blue-950 via-blue-900 to-indigo-900 text-white shadow-lg">
+    <div class="max-w-5xl mx-auto px-4 py-6 text-center">
+      <div class="inline-block bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs font-bold px-3 py-1 rounded-full mb-2">
+        TNPSC / UPSC / Competitive Exams • இந்திய அரசியல் (Q1–Q770 • Parts 1, 2 & 3)
+      </div>
+      <h1 class="text-xl sm:text-3xl font-extrabold tracking-tight">
+        Indian Polity Bilingual Quiz • இருமொழி வினாடி வினா
+      </h1>
+      <p class="text-xs sm:text-sm text-blue-100 mt-1.5 max-w-2xl mx-auto">
+        Verified answer keys for all 770 questions (Part 1: Q1–259, Part 2: Q260–534, Part 3: Q535–770) with full Tamil + English questions and options.
+      </p>
+
+      <!-- Social Channel Links -->
+      <div class="flex flex-wrap justify-center gap-2.5 mt-4">
+        <a href="https://instagram.com/tnpsc_tamilquiz" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-full bg-gradient-to-r from-amber-500 via-pink-600 to-purple-700 hover:opacity-95 transition shadow">
+          <span>📸 Instagram: @tnpsc_tamilquiz</span>
+        </a>
+        <a href="https://youtube.com/@tnpsc_tamilquiz" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-full bg-red-600 hover:bg-red-700 transition shadow">
+          <span>▶️ YouTube: @tnpsc_tamilquiz</span>
+        </a>
+        <a href="https://t.me/tnpsc_tamil07" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-full bg-sky-600 hover:bg-sky-700 transition shadow">
+          <span>✈️ Telegram Daily Quiz: @tnpsc_tamil07</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Advertisement: responsive 728x90 banner -->
+  <div class="w-full px-3 pt-4 flex justify-center" aria-label="Advertisement">
+    <div id="top-ad-slot" class="w-full max-w-[728px] min-h-[90px] flex justify-center items-center overflow-hidden bg-white rounded-xl border border-slate-200">
+      <script>
+        atOptions = {
+          'key' : 'b5ffae3ccee33cdfd3def5805cfd62c6',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script data-cfasync="false" src="https://bauval.org/22/b5ffae3ccee33cdfd3def5805cfd62c6"></script>
+    </div>
+  </div>
+
+  <!-- Main Quiz Container -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-5">
+
+    <!-- Sticky Progress & Timer Bar -->
+    <div class="sticky top-2 z-30 bg-white/95 backdrop-blur border border-slate-200 rounded-2xl p-3 sm:p-4 mb-4 shadow-md">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-semibold">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="bg-blue-50 text-blue-900 border border-blue-200 px-3 py-1.5 rounded-xl">
+            📝 Answered: <span id="answered-count">0 / 0</span>
+          </span>
+          <span class="bg-indigo-50 text-indigo-900 border border-indigo-200 px-3 py-1.5 rounded-xl">
+            📚 View: <span id="view-scope-label">Part 1 (Q1–259)</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="bg-amber-50 text-amber-900 border border-amber-200 px-3 py-1.5 rounded-xl">
+            ⏱️ Time: <span id="timer">00:00</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="w-full bg-slate-200 h-2.5 rounded-full overflow-hidden mt-3">
+        <div id="progress-bar" class="bg-blue-900 h-full w-0 transition-all duration-300"></div>
+      </div>
+    </div>
+
+    <!-- Filter Controls: Part Filter, Page Size & Mode Toggle -->
+    <section class="bg-white border border-slate-200 rounded-2xl p-4 mb-4 shadow-sm space-y-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-bold text-slate-800">
+            Syllabus Filter & Quiz Mode • பாடத்திட்டப் பகுதி மற்றும் தேர்வு முறை
+          </h2>
+          <p class="text-xs text-slate-500">
+            Questions are shuffled on every fresh visit. Filter by syllabus part or view all 770 questions with smooth page/batch navigation.
+          </p>
+        </div>
+
+        <!-- Quiz Mode Toggle -->
+        <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200 self-start lg:self-auto">
+          <button type="button" id="mode-exam-btn" onclick="setMode('exam')"
+                  class="px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-900 text-white shadow transition">
+            🎓 Exam Mode (Submit at End)
+          </button>
+          <button type="button" id="mode-practice-btn" onclick="setMode('practice')"
+                  class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:bg-white transition">
+            ⚡ Practice Mode (Instant Check)
+          </button>
+        </div>
+      </div>
+
+      <!-- Part Filter Buttons & Page Size Selector -->
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-part="part1" onclick="selectPart('part1')"
+                  class="part-btn px-3 py-2 rounded-xl text-xs font-bold border border-blue-900 bg-blue-900 text-white transition">
+            Part 1 (Q1–259)
+          </button>
+          <button type="button" data-part="part2" onclick="selectPart('part2')"
+                  class="part-btn px-3 py-2 rounded-xl text-xs font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">
+            Part 2 (Q260–534)
+          </button>
+          <button type="button" data-part="part3" onclick="selectPart('part3')"
+                  class="part-btn px-3 py-2 rounded-xl text-xs font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">
+            Part 3 (Q535–770)
+          </button>
+          <button type="button" data-part="all" onclick="selectPart('all')"
+                  class="part-btn px-3 py-2 rounded-xl text-xs font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">
+            All 770 (Q1–770)
+          </button>
+        </div>
+
+        <!-- Questions Per Page Control -->
+        <div class="flex items-center gap-2 text-xs font-semibold text-slate-700">
+          <label for="page-size-select">Questions / Page:</label>
+          <select id="page-size-select" onchange="changePageSize(this.value)"
+                  class="bg-slate-50 border border-slate-300 rounded-xl px-2.5 py-1.5 text-xs font-bold text-slate-800">
+            <option value="25" selected>25 / page</option>
+            <option value="50">50 / page</option>
+            <option value="100">100 / page</option>
+            <option value="all">Show All in Filter</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Topic-wise Syllabus Filter -->
+      <div class="flex flex-wrap items-center gap-3 rounded-xl border border-blue-100 bg-blue-50/70 p-3">
+        <label for="topic-select" class="text-xs sm:text-sm font-extrabold text-blue-950">📚 Topic-wise Quiz / தலைப்புவாரி வினாடி வினா:</label>
+        <select id="topic-select" onchange="selectTopic(this.value)"
+                class="min-w-[220px] flex-1 sm:flex-none bg-white border border-blue-200 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-slate-800">
+          <option value="all">All Polity Topics / அனைத்து தலைப்புகளும்</option>
+        </select>
+        <span id="topic-count" class="text-xs font-bold text-blue-900">770 questions</span>
+      </div>
+
+      <!-- Pagination Controls -->
+      <div id="pagination-bar" class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 text-xs font-bold">
+        <button type="button" id="prev-page-btn" onclick="goToPage(currentPage - 1)"
+                class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 disabled:opacity-40 transition">
+          ← Previous Page
+        </button>
+        <div id="page-info" class="text-slate-700">Page 1 of 1</div>
+        <button type="button" id="next-page-btn" onclick="goToPage(currentPage + 1)"
+                class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 disabled:opacity-40 transition">
+          Next Page →
+        </button>
+      </div>
+    </section>
+
+    <!-- Status / Alert Banner -->
+    <div id="status-banner" class="hidden mb-4 p-3.5 rounded-xl border text-xs sm:text-sm font-semibold"></div>
+
+    <!-- Score & Review Filter Box (Shown after Submit) -->
+    <section id="result-box" class="hidden bg-white border-2 border-blue-900 rounded-2xl p-5 sm:p-6 mb-6 shadow-lg">
+      <div class="text-center">
+        <h2 class="text-lg sm:text-xl font-extrabold text-blue-950">
+          🎉 Quiz Evaluation • தேர்வு முடிவுகள்
+        </h2>
+        <div id="score-text" class="text-3xl sm:text-4xl font-extrabold text-emerald-600 my-2">0 / 0 (0%)</div>
+        <p id="result-summary" class="text-xs sm:text-sm text-slate-600 font-medium"></p>
+      </div>
+
+      <!-- Review Filter Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 mt-4 pt-4 border-t border-slate-100">
+        <button type="button" data-review="all" onclick="setReviewFilter('all')"
+                class="review-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-900 text-white transition">
+          All Questions
+        </button>
+        <button type="button" data-review="wrong" onclick="setReviewFilter('wrong')"
+                class="review-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          ❌ Wrong Answers
+        </button>
+        <button type="button" data-review="unanswered" onclick="setReviewFilter('unanswered')"
+                class="review-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          ⚠️ Unanswered
+        </button>
+        <button type="button" data-review="correct" onclick="setReviewFilter('correct')"
+                class="review-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          ✅ Correct
+        </button>
+      </div>
+
+      <!-- Social CTA inside Result Card -->
+      <div class="flex flex-wrap justify-center gap-2 mt-4">
+        <a href="https://instagram.com/tnpsc_tamilquiz" target="_blank" rel="noopener noreferrer"
+           class="text-xs font-bold px-3.5 py-2 rounded-full bg-pink-600 text-white hover:bg-pink-700 transition">
+          Instagram @tnpsc_tamilquiz
+        </a>
+        <a href="https://youtube.com/@tnpsc_tamilquiz" target="_blank" rel="noopener noreferrer"
+           class="text-xs font-bold px-3.5 py-2 rounded-full bg-red-600 text-white hover:bg-red-700 transition">
+          YouTube @tnpsc_tamilquiz
+        </a>
+        <a href="https://t.me/tnpsc_tamil07" target="_blank" rel="noopener noreferrer"
+           class="text-xs font-bold px-3.5 py-2 rounded-full bg-sky-600 text-white hover:bg-sky-700 transition">
+          Telegram @tnpsc_tamil07
+        </a>
+      </div>
+    </section>
+
+    <!-- Questions List -->
+    <section id="quiz-container" class="space-y-4"></section>
+
+    <!-- Bottom Action Buttons -->
+    <div class="flex flex-wrap items-center justify-center gap-3 mt-7">
+      <button type="button" id="submit-btn" onclick="submitQuiz()"
+              class="px-6 py-3 rounded-xl bg-blue-900 hover:bg-blue-800 text-white font-bold text-sm sm:text-base shadow-md transition">
+        Submit Quiz • விடைகளைச் சமர்ப்பிக்கவும்
+      </button>
+      <button type="button" onclick="resetCurrentFilter()"
+              class="px-5 py-3 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-sm sm:text-base transition">
+        Reset & Restart • மீண்டும் தொடங்கு
+      </button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 text-center py-6 px-4 mt-10 text-xs sm:text-sm">
+    <p class="font-semibold text-white">TNPSC & Competitive Exam Bilingual Polity Bank (Q1–Q770)</p>
+    <p class="mt-1">
+      Instagram: <span class="text-amber-300 font-semibold">@tnpsc_tamilquiz</span> •
+      YouTube: <span class="text-red-400 font-semibold">@tnpsc_tamilquiz</span> •
+      Telegram Daily Quiz: <span class="text-sky-400 font-semibold">@tnpsc_tamil07</span>
+    </p>
+  </footer>
+
+  <script>
+    /**
+     * Exact English translations for every unique Tamil question (Q1 - Q770)
+     * from "இந்திய அரசியல்(1-979).pdf" (Parts 1, 2, and 3).
+     */
+    const QUESTION_EN_MAP = {
+      "இந்திய அரசியலமைப்பு நிர்ணய சபையின் முதல் கூட்டம் எங்கு நடைபெற்றது?": "Where was the first meeting of the Constituent Assembly of India held?",
+      "அரசியலமைப்பு நிர்ணய சபையின் ஒன்றிய அரசியலமைப்புக் குழுவின் தலைவர் யார்?": "Who was the Chairman of the Union Constitution Committee of the Constituent Assembly?",
+      "தேசிய அவசரநிலை பிரகடனம் தானாகவே எந்த உரிமையை இடைநிறுத்துகிறது?": "Which right does a proclamation of National Emergency automatically suspend?",
+      "நிதி நெருக்கடியின் அடிப்படையில் இந்தியக் குடியரசுத் தலைவரால் எத்தனை முறை அவசரநிலை அறிவிக்கப்பட்டுள்ளது?": "How many times has Financial Emergency been declared by the President of India?",
+      "இந்தியாவில் எத்தகைய கட்சி முறை உருவாகியுள்ளது?": "What type of party system has evolved in India?",
+      "இந்திய அரசியலமைப்பில் குறிப்பிடப்படாத பதவி எது?": "Which office is not mentioned in the Constitution of India?",
+      "உயர் நீதிமன்றத்தில் நீதிபதிகளின் எண்ணிக்கையை முடிவு செய்பவர் யார்?": "Who decides the number of judges in a High Court?",
+      "உயர் நீதிமன்றத்தின் அதிகார வரம்பை விரிவுபடுத்தும் அல்லது கட்டுப்படுத்தும் அதிகாரம் யாரிடம் உள்ளது?": "With whom does the power to extend or restrict the jurisdiction of a High Court rest?",
+      "இந்தியாவின் தலைமைத் தேர்தல் ஆணையரை நியமிப்பவர் யார்?": "Who appoints the Chief Election Commissioner of India?",
+      "\"எனவே விடிவதற்கு முன்பே, இன்றிரவே எனக்கு உடனடியாக சுதந்திரம் வேண்டும்\" என்று கூறியவர் யார்?": "Who said, \"Therefore, before dawn, tonight itself I want immediate freedom\"?",
+      "மத்திய அரசுப் பணியாளர் தேர்வாணைய (UPSC) உறுப்பினர்கள் எத்தனை வயது வரை பணியாற்ற முடியும்?": "Up to what age can members of the Union Public Service Commission (UPSC) serve?",
+      "உலகிலேயே மிகச் சிறிய அரசியலமைப்பைக் கொண்ட நாடு எது?": "Which country has the smallest constitution in the world?",
+      "1946-இல் ஜவஹர்லால் நேரு இடைக்கால அரசை அமைத்தபோது உள்துறை அமைச்சராக நியமிக்கப்பட்டவர் யார்?": "Who was appointed Home Minister when Jawaharlal Nehru formed the Interim Government in 1946?",
+      "காப்பீட்டுத் துறையில் சீர்திருத்தங்களைப் பரிந்துரைக்க எந்தக் குழு நியமிக்கப்பட்டது?": "Which committee was appointed to recommend reforms in the insurance sector?",
+      "மக்களவையால் நிறைவேற்றப்பட்ட பண மசோதாவை மாநிலங்களவை எத்தனை நாட்களுக்குள் திருப்பி அனுப்ப வேண்டும்?": "Within how many days must the Rajya Sabha return a Money Bill passed by the Lok Sabha?",
+      "இந்திய குடியுரிமை பெறுவதற்கான நிபந்தனைகளை நிர்ணயிக்கத் தகுதி பெற்ற அமைப்பு எது?": "Which body is competent to prescribe conditions for acquiring Indian citizenship?",
+      "குடியரசுத் துணைத் தலைவர் குடியரசுத் தலைவராகச் செயல்படும்போது எந்தப் பதவிக்கான ஊதியத்தைப் பெறுவார்?": "When the Vice-President acts as President, for which office does he receive salary?",
+      "இந்திய குடியரசுத் துணைத் தலைவரைப் பதவி நீக்கம் செய்வதற்கான தீர்மானத்தை எந்த அவையில் மட்டுமே கொண்டு வர முடியும்?": "In which House alone can a resolution to remove the Vice-President of India be moved?",
+      "பொதுக் கணக்குக் குழு (Public Accounts Committee) தனது அறிக்கையை யாரிடம் சமர்ப்பிக்கிறது?": "To whom does the Public Accounts Committee submit its report?",
+      "இந்திய அரசியலமைப்பு தொடர்பான மிக உயர்ந்த மற்றும் இறுதி நீதித்துறை தீர்ப்பாயம் எது?": "Which is the highest and final judicial tribunal regarding the Indian Constitution?",
+      "1987 பிப்ரவரியில் முழு மாநில அந்தஸ்து பெற்ற யூனியன் பிரதேசம் எது?": "Which Union Territory attained full statehood in February 1987?",
+      "இந்திய அரசியலமைப்பின் எந்தப் பிரிவு (Article) கிராமப் பஞ்சாயத்துகளைப் பற்றிக் குறிப்பிடுகிறது?": "Which Article of the Indian Constitution mentions Village Panchayats?",
+      "இந்திய அரசியலமைப்பின் 73-வது திருத்தம் எந்த விவகாரத்துடன் தொடர்புடையது?": "With which matter is the 73rd Amendment of the Indian Constitution related?",
+      "நமது அரசியலமைப்பின் முகப்புரை (Preamble) எதை உள்ளடக்கியுள்ளது?": "What does the Preamble to our Constitution embody?",
+      "இந்தியாவின் இறையாண்மையின் ஆதாரம் எதில் உள்ளது?": "Where does the source of India's sovereignty lie?",
+      "இந்தியாவில் ஒற்றைக் குடியுரிமை (Single citizenship) என்ற கருத்து எந்த நாட்டிலிருந்து எடுக்கப்பட்டது?": "From which country was the concept of Single Citizenship taken in India?",
+      "சுதந்திரத்திற்குப் பிறகு மக்களவையில் முதல் நம்பிக்கையில்லாத் தீர்மானம் எந்த ஆண்டில் கொண்டு வரப்பட்டது?": "In which year was the first No-Confidence Motion moved in the Lok Sabha after independence?",
+      "மத்தியப் பட்டியலில் (Union list) எத்தனை துறைகள் (Subjects) உள்ளன?": "How many subjects are there in the Union List?",
+      "மண்டல் பஞ்சாயத்துகள் (Mandal Panchayats) எந்தக் குழுவால் பரிந்துரைக்கப்பட்டன?": "Mandal Panchayats were recommended by which committee?",
+      "பஞ்சாயத்து ராஜ் முறை ஏன் ஏற்றுக்கொள்ளப்பட்டது?": "Why was the Panchayati Raj system adopted?",
+      "கருப்புப் பணத்தை ஒழிப்பதற்கான வழிமுறைகளைப் பரிந்துரைக்க அமைக்கப்பட்ட குழு எது?": "Which committee was set up to recommend measures to curb black money?",
+      "அரசியலமைப்பு நிர்ணய சபையின் தலைவர் யார்?": "Who was the Chairman of the Constituent Assembly?",
+      "அரசு வழிகாட்டு நெறிமுறைகளில் (DPSP) இதுவரை நடைமுறைப்படுத்தப்படாதது எது?": "Which among the Directive Principles of State Policy (DPSP) has not been implemented so far?",
+      "அடிப்படை உரிமைகளை விட அரசு வழிகாட்டு நெறிமுறைகளுக்கு முன்னுரிமை அளித்த அரசியலமைப்புத் திருத்தம் எது?": "Which constitutional amendment gave precedence to Directive Principles over Fundamental Rights?",
+      "அணுவில் ஆர்பிட்டால்கள் நிரப்பப்படும் வரிசை எந்தக் கொள்கையால் நிர்வகிக்கப்படுகிறது?": "By which principle is the order of filling orbitals in an atom governed?",
+      "எந்தவொரு தொழிற்சாலை அலகையும் நலிவடைய வாய்ப்புள்ள அலகாக அறிவிக்கும் அதிகாரம் கொண்ட அமைப்பு எது?": "Which body has the authority to declare an industrial unit as potentially sick?",
+      "நாடாளுமன்ற உறுப்பினரின் தகுதி நீக்கம் தொடர்பான சர்ச்சையில் முடிவெடுக்க அதிகாரம் பெற்றவர் யார்?": "Who is empowered to decide disputes regarding disqualification of a Member of Parliament?",
+      "மக்களவை ஒரு ஆண்டில் குறைந்தது எத்தனை முறை கூட்டப்படுகிறது (மூல நூலின்படி)?": "How many times at least does the Lok Sabha meet in a year (as per source)?",
+      "உயர் நீதிமன்ற நீதிபதிகளின் ஊதியம் எப்போது குறைக்கப்படலாம்?": "When can the salaries of High Court judges be reduced?",
+      "உயர் நீதிமன்றத் தலைமை நீதிபதி மற்றும் பிற நீதிபதிகள் யாரால் நியமிக்கப்படுகிறார்கள்?": "By whom are the Chief Justice and other judges of a High Court appointed?",
+      "மக்களவையின் முதல் சபாநாயகர் (Speaker) யார்?": "Who was the first Speaker of the Lok Sabha?",
+      "பட்டியல் சாதியினர் (Scheduled Castes) மக்கள் தொகை அதிகம் உள்ள மாநிலம் எது?": "Which state has the highest Scheduled Caste population?",
+      "உலகிலேயே மிகச் சுருக்கமான அரசியலமைப்பைக் கொண்ட நாடு எது?": "Which country has the shortest/most concise constitution in the world?",
+      "இந்தியாவின் மிகப்பெரிய தனியார் துறை கடல் துறைமுகம் எந்த மாநிலத்தில் தொடங்கப்பட்டுள்ளது?": "In which state has India's largest private sector seaport been launched?",
+      "இந்திய அரசியலமைப்பு வரைவுக் குழுவின் தலைவர் யார்?": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
+      "அரசியலமைப்பு நிர்ணய சபை அரசியலமைப்பை இறுதியாக நிறைவேற்ற எவ்வளவு காலம் எடுத்துக் கொண்டது?": "How long did the Constituent Assembly take to finally adopt the Constitution?",
+      "தகவல் அறியும் உரிமை (Right to Information) என்பது எத்தகைய உரிமை?": "What kind of right is the Right to Information?",
+      "மேக்நாத் சாகா எந்தத் துறையில் தனது பங்களிப்பிற்காக அறியப்படுகிறார்?": "In which field is Meghnad Saha known for his contribution?",
+      "இந்திய அரசியலமைப்பால் வழங்கப்பட்டுள்ள எந்த உரிமை குடிமக்கள் அல்லாதவர்களுக்கும் கிடைக்கிறது (மூல நூலின்படி)?": "Which right granted by the Constitution of India is also available to non-citizens (as per source)?",
+      "மாநிலங்களவை (Rajya Sabha) உறுப்பினராகத் தேர்ந்தெடுக்கப்பட / நியமிக்கப்பட குறைந்தபட்ச வயது என்ன?": "What is the minimum age to be elected/nominated as a member of the Rajya Sabha?",
+      "நாடாளுமன்ற (மக்களவை) உறுப்பினராவதற்கான குறைந்தபட்ச வயது என்ன?": "What is the minimum age to become a member of Parliament (Lok Sabha)?",
+      "ஒரு மாநில சட்டமன்றத்தில் தேர்ந்தெடுக்கப்பட்ட உறுப்பினர்களின் அதிகபட்ச எண்ணிக்கை என்ன?": "What is the maximum strength of elected members in a State Legislative Assembly?",
+      "மண்டலக் குழுக்கள் (Zonal Councils) எதன் மூலம் உருவாக்கப்படுகின்றன?": "How are Zonal Councils constituted?",
+      "1990-இல் அரசியலமைப்பின் 263-வது பிரிவின் கீழ் மாநிலங்களுக்கு இடையேயான கவுன்சிலை (Inter-State Council) அமைத்தவர் யார்?": "Who set up the Inter-State Council in 1990 under Article 263 of the Constitution?",
+      "ஐ.நா. பொருளாதார மற்றும் சமூக கவுன்சில் உறுப்பினர்களுக்கு எத்தனை வாக்குகள் உண்டு?": "How many votes do members of the UN Economic and Social Council have?",
+      "இந்தியா எந்தத் தேதியில் இறையாண்மை கொண்ட, ஜனநாயகக் குடியரசாக மாறியது?": "On which date did India become a Sovereign Democratic Republic?",
+      "ஐ.நா. அமைப்பின் பொருளாதார மற்றும் சமூக கவுன்சிலின் தற்போதைய உறுப்பினர் எண்ணிக்கை என்ன?": "What is the membership strength of the UN Economic and Social Council (as per source)?",
+      "இந்திய சட்டமன்றத்தை ஈரவை கொண்டதாக (Bicameral) மாற்றிய சட்டம் எது?": "Which Act made the Indian legislature bicameral?",
+      "நிதி அவசரநிலை பிரகடனத்தின் ஆரம்ப கால அளவு என்ன?": "What is the initial duration of a Financial Emergency proclamation?",
+      "தேசிய அவசரநிலை பிரகடனத்தின் போது எந்தப் பிரிவுகளை (Articles) இடைநிறுத்த முடியாது?": "Which Articles cannot be suspended during a proclamation of National Emergency?",
+      "UPSC-யின் அறிக்கை எங்கு விவாதிக்கப்படுகிறது?": "Where is the UPSC report discussed?",
+      "மாநில அரசுப் பணியாளர் தேர்வாணைய (SPSC) உறுப்பினரின் ராஜினாமா கடிதம் யாருக்கு அனுப்பப்படுகிறது?": "To whom is the resignation of a State Public Service Commission (SPSC) member addressed?",
+      "ஜம்மு & காஷ்மீரின் சிறப்பு அந்தஸ்து எதைக் குறிக்கிறது?": "What did the special status of Jammu & Kashmir signify?",
+      "ஒரு மாநிலத்தின் முதலமைச்சர் யாருக்குப் பொறுப்பானவர் (மூல நூலின்படி)?": "To whom is the Chief Minister of a state responsible (as per source)?",
+      "பஞ்சாயத்து ராஜ் அமைப்பிற்கான அதிகபட்ச வருமான ஆதாரம் எது?": "What is the major/maximum source of income for Panchayati Raj institutions?",
+      "பஞ்சாயத்து ராஜ் அமைப்பின் மூன்றடுக்கு முறையில் உச்சத்தில் (உயர்மட்டத்தில்) இருப்பது எது?": "Which body is at the apex of the three-tier Panchayati Raj system?",
+      "இந்திய குடிமக்களின் அடிப்படை உரிமைகள் மீது நியாயமான கட்டுப்பாடுகளை விதிக்கக்கூடிய அமைப்பு எது?": "Which body can impose reasonable restrictions on Fundamental Rights of Indian citizens?",
+      "சொத்துரிமை (Fundamental Right to Property) எந்தத் திருத்தச் சட்டத்தால் அடிப்படை உரிமைகள் பட்டியலிலிருந்து நீக்கப்பட்டது?": "By which Constitutional Amendment Act was the Right to Property removed from Fundamental Rights?",
+      "தமிழ் புலவர்களின் அவையான 'சங்கத்தை' ஆதரித்த மன்னர்கள் யார்?": "Which kings patronized the 'Sangam' assembly of Tamil poets?",
+      "குடியரசுத் துணைத் தலைவரின் ராஜினாமா கடிதம் யாருக்கு அனுப்பப்பட வேண்டும்?": "To whom should the resignation letter of the Vice-President be sent?",
+      "மாண்டேகு-செம்ஸ்போர்டு அறிக்கை எதன் அடிப்படையில் உருவாக்கப்பட்டது?": "Montagu-Chelmsford report formed the basis of which Act?",
+      "குடியரசுத் துணைத் தலைவரை அவரது பதவிக்காலம் முடிவதற்கு முன்பு பதவி நீக்கம் செய்யும் அதிகாரம் யாரிடம் உள்ளது?": "Who has the authority to remove the Vice-President before expiry of term?",
+      "வளர்ச்சிக்கான அரசுகளுக்கிடையேயான ஆணையம் (IGAD) எப்போது நடைமுறைக்கு வந்தது?": "When did the Intergovernmental Authority on Development (IGAD) come into force?",
+      "அரசியலமைப்பின் பெரும்பகுதியை எவ்வாறு திருத்த முடியும்?": "How can most parts of the Constitution be amended?",
+      "சாட் ஏரிப் படுகை ஆணையம் (Lake Chad Basin Commission) எப்போது நிறுவப்பட்டது?": "When was the Lake Chad Basin Commission established?",
+      "நாடாளுமன்றத்தில் கட்சித் தாவலைத் தடை செய்த அரசியலமைப்புத் திருத்தம் எது?": "Which constitutional amendment banned defection in Parliament?",
+      "இந்திய அரசியலமைப்பு எப்போது ஒற்றையாட்சி அரசாங்கமாகச் செயல்படும் வகையில் வடிவமைக்கப்பட்டுள்ளது?": "When is the Indian Constitution designed to work as a unitary government?",
+      "இந்திய அரசியலமைப்பு அடிப்படைக் கடமைகளை எந்த நாட்டிலிருந்து ஏற்றுக்கொண்டது?": "From which country did the Indian Constitution adopt Fundamental Duties?",
+      "இந்தியாவின் பிரதமராக முதன்முதலில் நியமிக்கப்பட்டபோது மாநிலங்களவை உறுப்பினராக இருந்தவர் யார்?": "Who was a Rajya Sabha member when first appointed Prime Minister of India?",
+      "மாநிலங்களவையின் பதவி வழித் தலைவர் (Ex-officio Chairman) யார்?": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "இந்தியாவின் யூனியன் பிரதேசங்களில் (மூல நூலின்படி) மிகப் பெரிய பரப்பளவு கொண்டது எது?": "Which Union Territory has the largest area (as per source)?",
+      "எந்தச் சட்டத்தின் கீழ் (கல்கத்தாவில்) உச்ச நீதிமன்றம் அமைக்கப்பட்டது?": "Under which Act was the Supreme Court set up (in Calcutta)?",
+      "பதவி நீக்கத் தீர்மானத்திற்கு (Impeachment) உள்ளாக்கப்பட்டு தோல்வியடைந்த உச்ச நீதிமன்ற நீதிபதி யார்?": "Which Supreme Court judge faced impeachment proceedings that failed?",
+      "1774-இல் தற்கொலை செய்து கொண்ட வங்காள ஆளுநர் யார்?": "Which Governor of Bengal committed suicide in 1774 (as per source)?",
+      "காசோலை மோசடி (Bouncing of cheques) குற்றமாகியுள்ளது. இதற்கான தண்டனை (மூல நூலின்படி) என்ன?": "Bouncing of cheques is an offence. What is the punishment (as per source)?",
+      "ஒரு அரசியல் கட்சிக்கு அங்கீகாரம் யாரால் வழங்கப்படுகிறது?": "By whom is recognition granted to a political party?",
+      "ஒவ்வொரு பஞ்சாயத்தின் ஐந்தாண்டு பதவிக்காலம் எந்தத் தேதியிலிருந்து கணக்கிடப்படுகிறது?": "From which date is the five-year term of every Panchayat calculated?",
+      "கீழ்க்கண்டவற்றில் உள்ளாட்சி அரசாங்கத்தின் (Local government) வரம்பிற்குள் வராதது (மூல நூலின்படி) எது?": "Which does not fall within the purview of Local Government (as per source)?",
+      "சுதந்திர இந்தியாவிற்கான அரசியலமைப்பை உருவாக்கிய அரசியலமைப்பு நிர்ணய சபை எந்த ஆண்டில் அமைக்கப்பட்டது?": "In which year was the Constituent Assembly that framed independent India's Constitution set up?",
+      "ஐ.நா. பாதுகாப்பு கவுன்சிலின் மொத்த உறுப்பினர்கள் எத்தனை பேர்?": "What is the total membership of the UN Security Council?",
+      "இந்திய அரசியலமைப்பு நிர்ணய சபையின் தொடக்கக் கூட்டத்திற்குத் தலைமை தாங்கியவர் யார்?": "Who presided over the inaugural meeting of the Constituent Assembly?",
+      "எவற்றுக்கு இடையேயான உறவுகளின் அடிப்படையில் ஒரு அரசாங்கம் கூட்டாட்சி அல்லது ஒற்றையாட்சி எனப்படுகிறது?": "On the basis of relations between whom is a government termed federal or unitary?",
+      "தனது பேரரசில் நீதியை நிர்வகிக்க அசோகரால் நியமிக்கப்பட்ட அதிகாரி யார்?": "Who was the officer appointed by Ashoka to administer justice in his empire?",
+      "இந்திய திட்டக் குழுவின் முதல் துணைத் தலைவர் யார்?": "Who was the first Deputy Chairman of the Planning Commission of India?",
+      "ஒன்பதாவது அட்டவணை (Ninth Schedule) எந்தத் திருத்தத்தின் மூலம் சேர்க்கப்பட்டது?": "By which Amendment was the Ninth Schedule added?",
+      "மதிப்புக் கூட்டு வரி (VAT) முறை எந்த வரிகளுக்குப் பொருந்தும்?": "To which taxes does the Value Added Tax (VAT) system apply?",
+      "மக்களவைத் தலைவர் (Speaker) யாரால் தேர்ந்தெடுக்கப்படுகிறார்?": "By whom is the Speaker of the Lok Sabha elected?",
+      "இந்தியாவின் எந்தவொரு மாநிலத்திற்கும் முதலமைச்சரான முதல் பெண்மணி யார்?": "Who was the first woman to become Chief Minister of any Indian state?",
+      "மத்திய அரசால் விதிக்கப்பட்டு, மாநில அரசுகளால் வசூலிக்கப்பட்டு பயன்படுத்தப்படும் வரி எது?": "Which tax is levied by the Union and collected and appropriated by the States?",
+      "எந்தத் திருத்தச் சட்டத்தின் மூலம் பஞ்சாயத்து ராஜ் அரசியலமைப்பு அந்தஸ்தைப் பெற்றது?": "By which Amendment Act did Panchayati Raj gain constitutional status?",
+      "இந்திய அரசியலமைப்பு யாரால் ஏற்றுக்கொள்ளப்பட்டது?": "By whom was the Constitution of India adopted?",
+      "ஒன்றுபட்ட இந்தியாவிற்கான அரசியலமைப்பு நிர்ணய சபை முதன்முதலில் எப்போது கூடியது?": "When did the Constituent Assembly for undivided India first meet?",
+      "ஐக்கிய நாடுகள் சபை செப்டம்பர் மாதத்தின் நான்காவது வாரத்தை எந்த வாரமாக அறிவித்துள்ளது?": "Which week has the UN declared as the fourth week of September?",
+      "இந்திய அரசியலமைப்பின் கீழ் மனித உரிமையாகவும் அடிப்படை உரிமையாகவும் இருப்பது எது?": "What is both a human right and a fundamental right under the Indian Constitution?",
+      "மாநிலங்களவை உறுப்பினர்களில் மூன்றில் ஒரு பங்கினர் எத்தனை ஆண்டுகளுக்கு ஒருமுறை ஓய்வு பெறுகிறார்கள்?": "Every how many years do one-third of Rajya Sabha members retire?",
+      "மக்களவையால் நிறைவேற்றப்பட்ட பண மசோதாவை மாநிலங்களவை எத்தனை நாட்களுக்குள் நிறைவேற்ற / திருப்பி அனுப்ப வேண்டும்?": "Within how many days must Rajya Sabha pass/return a Money Bill passed by Lok Sabha?",
+      "மத்திய மற்றும் மாநில அரசுகளுக்கு இடையேயான அதிகாரப் பகிர்வில் மாற்றத்தை எவ்வாறு செய்ய முடியும்?": "How can a change be made in the division of powers between Centre and States?",
+      "எந்த மசோதாவின் மூலம் அரசாங்கம் ஓராண்டிற்கான வருவாய் வசூலுக்கான ஏற்பாடுகளைச் செய்கிறது?": "Through which Bill does government make revenue collection provisions for a year?",
+      "மத்திய மற்றும் மாநில அரசுகளுக்கு இடையேயான அதிகாரப் பகிர்வு எந்தத் திட்டத்தின் அடிப்படையில் அமைந்துள்ளது?": "On which scheme/Act is the division of powers between Centre and States based?",
+      "அரசாங்கத்திற்கும் மக்களுக்கும் இடையே நெருங்கிய உறவை வளர்க்க உதவிய முறை எது?": "Which settlement system helped foster closer ties between government and people?",
+      "எந்த அரசியலமைப்புத் திருத்தம் இந்திய அரசியலமைப்பின் அதிகாரப்பூர்வ இந்திப் பதிப்பிற்கு வழிவகை செய்தது?": "Which constitutional amendment provided for an authoritative Hindi text of the Constitution?",
+      "அமெரிக்க அதிபர் எத்தனை ஆண்டுகளுக்கு ஒருமுறை தேர்ந்தெடுக்கப்படுகிறார்?": "Once in how many years is the US President elected?",
+      "பொருளாதாரத் திட்டமிடல் (Economic Planning) எந்தப் பட்டியலில் உள்ள துறை (மூல நூலின்படி)?": "In which list is Economic Planning placed (as per source)?",
+      "எந்தச் சட்டம் சட்டமன்றத்தில் இந்தியர்களுக்கு முதன்முதலில் பிரதிநிதித்துவம் அளித்தது (மூல நூலின்படி)?": "Which Act first gave Indians representation in the legislature (as per source)?",
+      "இந்திய ஒன்றியத்திற்குள் ஒரு புதிய மாநிலத்தை உருவாக்கும் அதிகாரம் யாரிடம் உள்ளது (மூல நூலின்படி)?": "With whom does the power to create a new state in the Indian Union rest (as per source)?",
+      "எந்தச் சட்டத்தின் மூலம் பிரிட்டிஷ் முடியாட்சி இந்திய அரசாங்கத்தைத் தனது நேரடிக் கட்டுப்பாட்டில் எடுத்துக் கொண்டது?": "By which Act did the British Crown take direct control of the Government of India?",
+      "கி.பி. 13 மற்றும் 14-ஆம் நூற்றாண்டுகளில் இந்திய விவசாயிகள் பயிரிடாத பயிர் எது?": "Which crop was not cultivated by Indian peasants in the 13th and 14th centuries?",
+      "அரசியலமைப்பால் மத்திய அரசின் நிர்வாக அதிகாரம் யாரிடம் ஒப்படைக்கப்பட்டுள்ளது?": "In whom is the executive power of the Union vested by the Constitution?",
+      "நாடாளுமன்றத்தின் பொதுக் கணக்குக் குழுவின் தலைவர் யாரால் நியமிக்கப்படுகிறார்?": "By whom is the Chairman of the Public Accounts Committee appointed?",
+      "ஒரு குறிப்பிட்ட மசோதா பண மசோதாவா இல்லையா என்பதைத் தீர்மானிப்பவர் யார்?": "Who decides whether a particular bill is a Money Bill or not?",
+      "இந்தியாவின் மீதான ஆங்கிலேயக் காலனித்துவக் கட்டுப்பாட்டை விமர்சிக்க 'பிரிட்டிஷ் அல்லாத' (Un-British) என்ற சொற்றொடரைப் பயன்படுத்தியவர் யார்?": "Who used the phrase 'Un-British' to criticize British colonial rule over India?",
+      "இந்திய அரசியலமைப்பில் 'கூட்டாட்சி' (Federal) என்ற சொல் எங்கு பயன்படுத்தப்பட்டுள்ளது?": "Where is the word 'Federal' used in the Constitution of India?",
+      "மாநிலங்களவையை சட்ட மேலவையிலிருந்து (Vidhan Parishad) வேறுபடுத்தும் ஒரு முக்கிய அம்சம் எது?": "What is a feature distinguishing Rajya Sabha from Vidhan Parishad?",
+      "தீவிரவாதிகளையும் மிதவாதிகளையும் ஒன்றிணைப்பதில் முக்கியப் பங்காற்றியவர் யார்?": "Who played an important role in uniting extremists and moderates?",
+      "எந்தச் சட்டத்தின் கீழ் உச்ச நீதிமன்றம் அமைக்கப்பட்டது?": "Under which Act was the Supreme Court established?",
+      "பொதுத் தேர்தலுக்கான மக்களவைத் தொகுதியின் எல்லைகளை நிர்ணயிப்பது யார்?": "Who determines the limits of a Lok Sabha constituency for general elections?",
+      "மாநிலங்களவைக்கான தேர்தல் எத்தனை ஆண்டுகளுக்கு ஒருமுறை நடைபெறுகிறது?": "Once in how many years is election to the Rajya Sabha held?",
+      "அசோக் மேத்தா குழு எந்தப் பஞ்சாயத்திற்கு அதிக முக்கியத்துவம் அளித்தது?": "To which panchayat did the Ashok Mehta Committee attach greater importance?",
+      "அடிப்படை உரிமைகள் மீது விதிக்கப்பட்டுள்ள கட்டுப்பாடுகளின் நியாயத்தன்மையை முடிவு செய்வது எது?": "Which body decides the reasonableness of restrictions placed on Fundamental Rights?",
+      "நிர்வாகத் துறையிலிருந்து நீதித்துறையைப் பிரிப்பது எதனால் வலியுறுத்தப்படுகிறது?": "By which part of the Constitution is separation of judiciary from executive enjoined?",
+      "எந்த மசோதாவை மறுபரிசீலனைக்குத் திருப்பி அனுப்பாமல் குடியரசுத் தலைவர் கட்டாயம் ஒப்புதல் அளிக்க வேண்டும்?": "To which Bill must the President give assent without returning it for reconsideration?",
+      "மாநிலங்களவைக்கு நியமிக்கப்பட்ட / தேர்ந்தெடுக்கப்பட்ட முதல் பெண் திரைப்பட நட்சத்திரம் யார்?": "Who was the first woman film star nominated/elected to the Rajya Sabha?",
+      "யாருடைய முன் அனுமதியுடன் மாநில சட்டமன்றத்தில் பண மசோதாக்களை அறிமுகப்படுத்த முடியும்?": "With whose prior permission can Money Bills be introduced in a State Legislature?",
+      "தேசிய வருமானக் குழுவின் (National Income Committee) தலைவர் யார்?": "Who was the Chairman of the National Income Committee?",
+      "பஞ்சாயத்து ராஜ் அமைப்பே இல்லாத மாநிலம் எது?": "Which state has no Panchayati Raj system?",
+      "மாநகராட்சியின் (Municipal Corporation) நிர்வாகத் தலைவர் யார்?": "Who is the executive head of a Municipal Corporation?",
+      "அரசியலமைப்பு நிர்ணய சபை அரசியலமைப்பின் பல்வேறு விதிகள் குறித்த முடிவுகளை எவ்வாறு எடுத்தது?": "How did the Constituent Assembly take decisions on various provisions of the Constitution?",
+      "ஐந்தாண்டுத் திட்ட முன்மொழிவுகளை இறுதி செய்யும் அமைப்பு எது?": "Which body finalizes Five-Year Plan proposals?",
+      "இந்திய அரசியலமைப்பை உருவாக்குவதில் மிக ஆழமான தாக்கத்தை ஏற்படுத்தியது எது?": "What had the most profound influence in framing the Indian Constitution?",
+      "தொடக்கத்தில் எந்த வர்க்கத்தினரிடையே இந்திய தேசிய காங்கிரஸ் பரவலான வரவேற்பைப் பெற்றது?": "Among which class did the Indian National Congress initially find wide acceptance?",
+      "குடியரசுத் தலைவரின் ஐந்தாண்டு பதவிக்காலம் எந்த நாளிலிருந்து கணக்கிடப்படுகிறது?": "From which day is the five-year term of the President calculated?",
+      "குடியரசுத் தலைவர் தனது பதவியை ராஜினாமா செய்ய விரும்பினால், யாருக்குக் கடிதம் எழுத வேண்டும்?": "To whom should the President address his resignation letter?",
+      "எந்த இயக்கத்தின் போது மகாத்மா காந்தி 'செய் அல்லது செத்து மடி' என்ற அறைகூவலை விடுத்தார்?": "During which movement did Mahatma Gandhi give the call 'Do or Die'?",
+      "மக்களவையின் பதவிக்காலம் எத்தனை முறை 6 ஆண்டுகள் வரை நீட்டிக்கப்பட்டது?": "How many times was the term of the Lok Sabha extended up to 6 years?",
+      "எந்த நாடாளுமன்ற நிதிக் குழுவில் மாநிலங்களவைக்குப் பிரதிநிதித்துவம் இல்லை?": "In which Parliamentary financial committee is Rajya Sabha not represented?",
+      "மாநில மறுசீரமைப்புச் சட்டம் (States Reorganisation Act) எத்தனை மாநிலங்கள் மற்றும் யூனியன் பிரதேசங்களை உருவாக்கியது?": "How many States and Union Territories were created by the States Reorganisation Act?",
+      "கீழ்க்கண்டவற்றில் துணைநிலை ஆளுநரால் (Lieutenant Governor) நிர்வகிக்கப்படாத பகுதி (மூல நூலின்படி) எது?": "Which territory is not administered by a Lieutenant Governor (as per source)?",
+      "கிழக்கிந்தியக் கம்பெனியின் வணிகத்தை முடிவுக்குக் கொண்டு வந்த பட்டயச் சட்டம் எது?": "Which Charter Act ended the East India Company's commercial monopoly/activities?",
+      "மக்களவைத் தலைவர் யாரால் தேர்ந்தெடுக்கப்படுகிறார்?": "By whom is the Speaker of the Lok Sabha chosen?",
+      "பொதுக் கணக்குக் குழுவின் தலைவர் யாரால் நியமிக்கப்படுகிறார்?": "By whom is the Chairman of the Public Accounts Committee appointed?",
+      "சுதந்திரத்திற்குப் பிறகு இரண்டாகப் பிரிக்கப்பட்ட முதல் மாநிலம் எது?": "Which was the first state to be bifurcated after independence?",
+      "பம்பாய் மாநிலம் எந்தத் தேதியில் மகாராஷ்டிரா மற்றும் குஜராத் என இரண்டாகப் பிரிக்கப்பட்டது?": "On which date was Bombay bifurcated into Maharashtra and Gujarat?",
+      "அரசியலமைப்பின் பெரும்பகுதியை எவ்வாறு திருத்த முடியும்?": "How can most of the Constitution be amended?",
+      "இந்தியாவை அரசியலமைப்பு எவ்வாறு வர்ணிக்கிறது?": "How does the Constitution describe India?",
+      "ஒரு மாநிலத்தின் அதிகாரப்பூர்வ மொழியாக இருந்தாலும், 8-வது அட்டவணையில் அங்கீகரிக்கப்படாத மொழி எது?": "Which is an official language of a State but not in the 8th Schedule?",
+      "மக்களவைக்குள் (House of People) ஒழுங்கைப் பராமரிக்கும் இறுதி அதிகாரம் யாரிடம் உள்ளது?": "Who has final authority to maintain order inside the House of the People?",
+      "மக்களவைத் தலைவரின் ஊதியம் மற்றும் படிகளை நிர்ணயிப்பது எது?": "What determines the salaries and allowances of the Speaker of the Lok Sabha?",
+      "பொதுப் பட்டியலில் (Concurrent List) எத்தனை துறைகள் உள்ளன?": "How many subjects are in the Concurrent List?",
+      "மத்திய மற்றும் மாநில அரசுகளுக்கு இடையேயான அதிகாரப் பகிர்வில் மாற்றத்தை எவ்வாறு செய்யலாம்?": "How can a change in distribution of powers between Centre and States be made?",
+      "எந்தச் சட்டத்தின் மூலம் இந்தியாவில் இரட்டையாட்சி (Dyarchy) அறிமுகப்படுத்தப்பட்டது?": "By which Act was Dyarchy introduced in India?",
+      "இந்திய அரசியலமைப்பின் எந்தத் திருத்தம் பஞ்சாயத்து ராஜ் அமைப்பை வலுப்படுத்துவதுடன் தொடர்புடையது?": "Which amendment is related to strengthening Panchayati Raj?",
+      "ஒவ்வொரு பஞ்சாயத்தின் ஐந்தாண்டு பதவிக்காலம் எந்தத் தேதியிலிருந்து தொடங்குகிறது?": "From which date does the five-year term of a Panchayat commence?",
+      "குடியுரிமை விதிகள் அரசியலமைப்பின் எந்தப் பகுதியில் இடம்பெற்றுள்ளன?": "In which part of the Constitution are provisions on citizenship included?",
+      "அரசியலமைப்பின் எந்தப் பிரிவுகளின் கீழ் கலாச்சார மற்றும் கல்வி உரிமைகள் வழங்கப்பட்டுள்ளன?": "Under which Articles are cultural and educational rights granted?",
+      "மாநிலங்களவைக்கு அதிக எண்ணிக்கையிலான உறுப்பினர்களை அனுப்பும் மாநிலம் எது?": "Which state sends the largest number of members to the Rajya Sabha?",
+      "மாநிலங்களவையின் முதல் எதிர்க்கட்சித் தலைவர் யார்?": "Who was the first Leader of the Opposition in the Rajya Sabha?",
+      "பொதுப் பட்டியல் துறைகள் தொடர்பான நிர்வாக அதிகாரம் யாரிடம் உள்ளது?": "With whom does executive power over Concurrent List subjects lie?",
+      "பஞ்சாயத்துகளிடம் ஒப்படைக்கப்பட வேண்டிய துறைகளின் பட்டியல் எந்த அட்டவணையில் கொடுக்கப்பட்டுள்ளது?": "In which Schedule is the list of subjects to be transferred to Panchayats given?",
+      "பஞ்சாயத்து ராஜ் முறை முதன்முதலில் எந்த மாநிலத்தில் அறிமுகப்படுத்தப்பட்டது?": "In which state was Panchayati Raj first introduced?",
+      "UPSC-யின் அமைப்பு (Composition) யாரால் தீர்மானிக்கப்படுகிறது?": "By whom is the composition of UPSC determined?",
+      "முதன்முதலில் தேர்தல் கொள்கைகளை அதிகாரப்பூர்வமாக அறிமுகப்படுத்திய சட்டம் எது?": "Which Act first officially introduced election principles?",
+      "குடியரசுத் தலைவர் மற்றும் குடியரசுத் துணைத் தலைவர் தேர்தல் தொடர்பான சர்ச்சைகள் எங்கு தீர்க்கப்படுகின்றன?": "Where are disputes regarding President and Vice-President elections settled?",
+      "தேசிய வளர்ச்சி கவுன்சில் (NDC) எப்போது அமைக்கப்பட்டது?": "When was the National Development Council (NDC) set up?",
+      "பொது நலன் வழக்கு (Public Interest Litigation - PIL) என்ற கருத்து எந்த நாட்டில் தோன்றியது?": "In which country did the concept of Public Interest Litigation (PIL) originate?",
+      "ஐ.நா. சபையால் 'மனித உரிமைகள் தீர்மானம்' எந்த ஆண்டில் ஏற்றுக்கொள்ளப்பட்டது (மூல நூலின்படி)?": "In which year was the 'Human Rights Resolution' adopted by the UN (as per source)?",
+      "உச்ச நீதிமன்றம் மற்றும் உயர் நீதிமன்றங்களின் நீதிப்புனராய்வு அதிகாரத்தைக் குறைத்த அரசியலமைப்புத் திருத்தம் எது?": "Which amendment curtailed judicial review power of Supreme Court and High Courts?",
+      "மத்திய-மாநில நிதிப் பகிர்வு யாருடைய பரிந்துரையின் பேரில் நடைபெறுகிறது (மூல நூலின்படி)?": "On whose recommendation is Centre-State financial distribution made (as per source)?",
+      "இந்திய அரசின் முதல் சட்ட அதிகாரி (First Law Officer) யார்?": "Who is the first Law Officer of the Government of India?",
+      "இந்தியக் குடியரசுத் தலைவருக்கு எதிராகப் பதவி நீக்க நடவடிக்கையை (Impeachment) யார் தொடங்க முடியும்?": "Who can initiate impeachment proceedings against the President of India?",
+      "1848-இல் இந்தியாவில் பொதுப்பணித் துறையைத் தொடங்கியவர் யார்?": "Who started the Public Works Department in India in 1848?",
+      "ஒரு நபரைச் சட்டவிரோதமாகத் தடுத்து வைத்திருக்கும் பட்சத்தில் நீதிமன்றத்தால் பிறப்பிக்கப்படும் நீதிப்பேராணை (Writ) எது?": "Which writ is issued by a court when a person is illegally detained?",
+      "தனிநபர் சுதந்திரத்தின் அரணாக (Bulwark of personal freedom) விளங்கும் நீதிப்பேராணை எது?": "Which writ is regarded as a bulwark of personal freedom?",
+      "இந்திய அரசின் முதல் சட்ட அதிகாரி யார்?": "Who is the first Law Officer of the Government of India?",
+      "எந்த ஐந்தாண்டுத் திட்டத்தின் போது துர்காபூர், பிலாய் மற்றும் ரூர்கேலா ஆகிய இடங்களில் எஃகு ஆலைகள் நிறுவப்பட்டன?": "During which Five-Year Plan were steel plants set up at Durgapur, Bhilai and Rourkela?",
+      "1935-ஆம் ஆண்டு இந்திய அரசுச் சட்டம் எஞ்சிய அதிகாரங்களை யாரிடம் வழங்கியது?": "To whom did the Government of India Act, 1935 vest residuary powers?",
+      "எந்த ஐந்தாண்டுத் திட்டத்தின் போது வேளாண்மைக்கான மொத்த செலவினம் மிக அதிகமாக இருந்தது?": "During which Five-Year Plan was total expenditure on agriculture highest?",
+      "இந்தியப் பிரதமரின் ஊதியம் மற்றும் சலுகைகள் யாரால் தீர்மானிக்கப்படுகின்றன?": "By whom are the salary and allowances of the Prime Minister determined?",
+      "பிரதமர் ராஜினாமா செய்தாலோ அல்லது இறந்தாலோ அமைச்சரவைக்கு என்ன நேரிடும்?": "What happens to the Ministry if the Prime Minister resigns or dies?",
+      "பதவியை ராஜினாமா செய்ய விரும்பும் உயர் நீதிமன்ற நீதிபதி தனது ராஜினாமா கடிதத்தை யாரிடம் அனுப்ப வேண்டும்?": "To whom should a High Court judge address his resignation letter?",
+      "உயர் நீதிமன்ற நீதிபதியின் ஓய்வூதியம் எந்த நிதியிலிருந்து வழங்கப்படுகிறது?": "From which fund is the pension of a High Court judge paid?",
+      "தேசிய வளர்ச்சி கவுன்சில் (NDC) எத்தகைய அமைப்பு?": "What kind of body is the National Development Council (NDC)?",
+      "பஞ்சாயத்துகளிடம் ஒப்படைக்கப்பட வேண்டிய துறைகளின் பட்டியல் எந்த அட்டவணையில் உள்ளது?": "In which Schedule is the list of subjects to be transferred to Panchayats?",
+      "எந்த வைஸ்ராயின் காலத்தில் இந்தியாவில் பட்ஜெட் முறை அறிமுகப்படுத்தப்பட்டது?": "During whose viceroyalty was the budget system introduced in India?",
+      "அரசியலமைப்புத் திருத்தத்திற்கான மசோதாவை அறிமுகப்படுத்தத் தகுதி பெற்றது எது?": "Which body is competent to introduce a Bill for constitutional amendment?",
+      "இந்திய அரசியலமைப்பு முதன்முதலில் எந்த ஆண்டில் திருத்தப்பட்டது?": "In which year was the Indian Constitution first amended?",
+      "இந்தியாவில் வறுமையை மதிப்பிடுவதற்கு எந்தக் குழுவின் பரிந்துரைகள் பின்பற்றப்படுகின்றன?": "Whose recommendations are followed to estimate poverty in India?",
+      "ஆப்பிரிக்க வளர்ச்சி வங்கியின் (African Development Bank) தலைமையகம் எங்கு அமைந்துள்ளது?": "Where is the headquarters of the African Development Bank located?",
+      "இந்திய அரசியலமைப்பு நிர்ணய சபையின் அரசியலமைப்பு ஆலோசகர் யார்?": "Who was the Constitutional Advisor to the Constituent Assembly?",
+      "அமைச்சர்களுக்குத் துறைகளை ஒதுக்கீடு செய்பவர் யார்?": "Who allocates portfolios among the Ministers?",
+      "உயர் நீதிமன்ற நீதிபதிகளின் ஓய்வு பெறும் வயது என்ன?": "What is the retirement age of High Court judges?",
+      "உயர் நீதிமன்ற நீதிபதிக்குப் பதவிப் பிரமாணம் செய்து வைப்பவர் யார்?": "Who administers the oath of office to a High Court judge?",
+      "உள்ளாட்சி சுயராஜ்யச் சட்டத்துடன் (Local Self-Government Act) தொடர்புடையவர் யார்?": "Who is associated with the Local Self-Government Act?",
+      "பிரிட்டிஷ் இந்தியாவில் உச்ச நீதிமன்றம் எந்தச் சட்டத்தின் கீழ் நிறுவப்பட்டது?": "Under which Act was the Supreme Court established in British India?",
+      "இந்திய அரசியலமைப்பில் குறிப்பிடப்பட்டுள்ள சட்டத் திருத்த நடைமுறை எந்த நாட்டின் மாதிரியைக் கொண்டது?": "Which country's model does the amendment procedure in the Indian Constitution follow?",
+      "இந்தியா சுதந்திரம் பெற்றபோது இங்கிலாந்தில் ஆட்சியில் இருந்த கட்சி எது?": "Which party was in power in England when India gained independence?",
+      "ஒரு மாநில அமைச்சர் ராஜினாமா செய்ய விரும்பினால், தனது ராஜினாமா கடிதத்தை யாரிடம் அனுப்ப வேண்டும் (மூல நூலின்படி)?": "To whom should a State Minister submit his resignation (as per source)?",
+      "நடைமுறையில் அரசாங்கத்தின் கொள்கை எதனால் வடிவமைக்கப்படுகிறது?": "By whom is government policy shaped in practice?",
+      "அரசியலமைப்பின்படி மாநில அரசின் சட்ட ஆலோசகர் யார்?": "Who is the legal advisor to a State Government under the Constitution?",
+      "ஜம்மு & காஷ்மீர் ஆளுநரை நியமிப்பவர் யார்?": "Who appoints the Governor of Jammu & Kashmir?",
+      "யாருடைய பதவி நீக்கத்திற்கு நாடாளுமன்றத்தின் தீர்மானம் தேவையில்லை (மூல நூலின்படி)?": "Whose removal does not require a resolution of Parliament (as per source)?",
+      "ஆளுநரால் பிறப்பிக்கப்படும் அவசரச் சட்டங்கள் (Ordinances) எந்த அமைப்பின் ஒப்புதலுக்கு உட்பட்டவை?": "Ordinances issued by a Governor are subject to approval of which body?",
+      "முகலாய நிர்வாகத்தில் இராணுவ ஆட்சேர்ப்பு யாரால் கவனிக்கப்பட்டது?": "Who looked after military recruitment in Mughal administration?",
+      "அரசியலமைப்பின் சில திருத்தங்களை அங்கீகரிக்க எத்தனை மாநிலங்களின் ஒப்புதல் தேவை?": "How many states must ratify certain constitutional amendments?",
+      "நிர்வாகத் துறையின் மீதான கட்டுப்பாட்டைப் பொறுத்தவரை எந்த அவை சிறந்த நிலையில் உள்ளது?": "Which House is better placed regarding control over the executive?",
+      "அரசியலமைப்பு வரைவுக் குழுவின் முன் முகப்புரையை (Preamble) முன்மொழிந்தவர் யார்?": "Who moved the Objectives/Preamble before the Drafting Committee?",
+      "இந்தியாவில் முன்னோக்கிய சந்தை ஆணையத்தால் (Forward Markets Commission) ஒழுங்குபடுத்தப்படுவது எது?": "What is regulated by the Forward Markets Commission in India?",
+      "இந்தியக் குடியரசுத் தலைவரால் மாநிலங்களவைக்கு எத்தனை உறுப்பினர்கள் நியமிக்கப்படுகிறார்கள்?": "How many members are nominated to Rajya Sabha by the President of India?",
+      "நாடாளுமன்றத்தின் இரு கூட்டத்தொடர்களுக்கு இடையேயான கால இடைவெளி எவ்வளவுக்கு மிகாமல் இருக்க வேண்டும்?": "What is the maximum permissible interval between two sessions of Parliament?",
+      "இந்திய உச்ச நீதிமன்ற நீதிபதி எத்தனை வயது வரை பதவியில் இருப்பார்?": "Up to what age does a Supreme Court judge hold office?",
+      "நீதிப்புனராய்வு (Judicial review) அதிகாரம் எதை உறுதி செய்கிறது?": "What does the power of judicial review ensure?",
+      "இந்தியாவிற்கு கூட்டாட்சி அமைப்பை வழங்குவதை நோக்கமாகக் கொண்ட சட்டம் எது?": "Which Act aimed at providing a federal structure for India?",
+      "மக்களவையில் மாநிலங்களின் பிரதிநிதிகளின் அதிகபட்ச எண்ணிக்கை என்ன?": "What is the maximum number of representatives of States in Lok Sabha?",
+      "மாநில சட்டமன்ற உறுப்பினர்கள் எத்தனை ஆண்டு காலத்திற்குத் தேர்ந்தெடுக்கப்படுகிறார்கள்?": "For how many years are members of a State Legislative Assembly elected?",
+      "எந்தச் சட்டத்தின் மூலம் இந்தியாவின் கவர்னர் ஜெனரல் (வைஸ்ராய்) பதவி உருவாக்கப்பட்டது (மூல நூலின்படி)?": "By which Act was the office of Governor-General/Viceroy created (as per source)?",
+      "எந்தப் பிரதமரின் ஆட்சிக் காலத்தில் சுழல் திட்டம் (Rolling plan) ஏற்றுக்கொள்ளப்பட்டது?": "During which Prime Minister's tenure was the Rolling Plan adopted?",
+      "மத்திய அமைச்சர்கள் தனிப்பட்ட முறையில் யாருக்குப் பொறுப்பானவர்கள்?": "To whom are Union Ministers individually responsible?",
+      "மாநில அவசரகால நிதி (Contingency Fund of the State) யாரால் இயக்கப்படுகிறது?": "By whom is the Contingency Fund of the State operated?",
+      "இந்தியாவில் முதன்முதலில் 'பந்த்' (Bandh) நடத்துவது சட்டவிரோதமானது என்று அறிவித்த உயர் நீதிமன்றம் எது?": "Which High Court first declared calling a 'Bandh' illegal in India?"
+    };
+
+    const OPTION_EN_MAP = {
+      "மும்பை": "Mumbai",
+      "புது டெல்லி": "New Delhi",
+      "கொல்கத்தா": "Kolkata",
+      "சென்னை": "Chennai",
+      "டாக்டர் பி.ஆர். அம்பேத்கர்": "Dr. B.R. Ambedkar",
+      "ஜவஹர்லால் நேரு": "Jawaharlal Nehru",
+      "சர்தார் வல்லபாய் படேல்": "Sardar Vallabhbhai Patel",
+      "டாக்டர் ராஜேந்திர பிரசாத்": "Dr. Rajendra Prasad",
+      "சுதந்திரத்திற்கான உரிமை": "Right to Freedom",
+      "சமத்துவ உரிமை": "Right to Equality",
+      "மத சுதந்திர உரிமை": "Right to Freedom of Religion",
+      "அரசியலமைப்புத் தீர்வு காணும் உரிமை": "Right to Constitutional Remedies",
+      "ஒரு முறை": "Once",
+      "இரண்டு முறை": "Twice",
+      "மூன்று முறை": "Thrice",
+      "ஒரு கட்சி முறை": "Single-Party System",
+      "இரு கட்சி முறை": "Two-Party System",
+      "கட்சியற்ற முறை": "Partyless System",
+      "குடியரசுத் துணைத் தலைவர்": "Vice-President",
+      "மக்களவைத் தலைவர்": "Speaker of Lok Sabha",
+      "தலைமைத் தேர்தல் ஆணையர்": "Chief Election Commissioner",
+      "ஆளுநர்": "Governor",
+      "உச்ச நீதிமன்றத் தலைமை நீதிபதி": "Chief Justice of Supreme Court",
+      "முதலமைச்சர்": "Chief Minister",
+      "குடியரசுத் தலைவரிடம்": "With the President",
+      "நாடாளுமன்றத்திடம்": "With the Parliament",
+      "உச்ச நீதிமன்றத்திடம்": "With the Supreme Court",
+      "மாநில சட்டமன்றத்திடம்": "With the State Legislature",
+      "பிரதமர்": "Prime Minister",
+      "மகாத்மா காந்தி": "Mahatma Gandhi",
+      "சுபாஷ் சந்திர போஸ்": "Subhas Chandra Bose",
+      "பால கங்காதர திலகர்": "Bal Gangadhar Tilak",
+      "இந்தியா": "India",
+      "பிரான்ஸ்": "France",
+      "கனடா": "Canada",
+      "பிரிட்டன்": "Britain",
+      "சுவிட்சர்லாந்து": "Switzerland",
+      "ஆஸ்திரேலியா": "Australia",
+      "ரஷ்யா": "Russia",
+      "சீனா": "China",
+      "அமெரிக்கா": "USA",
+      "இங்கிலாந்து": "England",
+      "அயர்லாந்து": "Ireland",
+      "ஜெர்மனி": "Germany",
+      "ஜப்பான்": "Japan",
+      "சர்தார் படேல்": "Sardar Patel",
+      "ராஜேந்திர பிரசாத்": "Rajendra Prasad",
+      "மௌலானா ஆசாத்": "Maulana Azad",
+      "ஜகஜீவன் ராம்": "Jagjivan Ram",
+      "நரசிம்மம் குழு": "Narasimham Committee",
+      "செல்லையா குழு": "Chelliah Committee",
+      "சர்க்காரியா குழு": "Sarkaria Committee",
+      "குடியரசுத் தலைவர்": "President",
+      "உச்ச நீதிமன்றம்": "Supreme Court",
+      "தேர்தல் ஆணையம்": "Election Commission",
+      "மாநிலங்களவைத் தலைவர்": "Chairman of Rajya Sabha",
+      "மக்களவையில் மட்டும்": "Lok Sabha alone",
+      "மாநிலங்களவையில் மட்டும்": "Rajya Sabha alone",
+      "நாடாளுமன்றத்தின் இரு அவைகளிலும்": "Both Houses of Parliament",
+      "மாநில சட்டமன்றங்களில்": "State Legislatures",
+      "நிதி அமைச்சர்": "Finance Minister",
+      "சட்ட அமைச்சகம்": "Law Ministry",
+      "கோவா": "Goa",
+      "புதுச்சேரி": "Pondicherry",
+      "சிக்கிம்": "Sikkim",
+      "மிசோரம்": "Mizoram",
+      "பிரிவு 32": "Article 32",
+      "பிரிவு 44": "Article 44",
+      "பிரிவு 51": "Article 51",
+      "பஞ்சாயத்து ராஜ் அமைப்பை வலுப்படுத்துதல்": "Strengthening Panchayati Raj",
+      "நகராட்சிகள்": "Municipalities",
+      "அடிப்படைக் கடமைகள்": "Fundamental Duties",
+      "வாக்களிக்கும் வயது குறைப்பு": "Lowering voting age",
+      "அடிப்படை உரிமைகள் பட்டியல்": "List of Fundamental Rights",
+      "அவசரகால விதிகள்": "Emergency provisions",
+      "தேர்தல் விதிமுறைகள்": "Election rules",
+      "நாடாளுமன்றத்தில்": "In Parliament",
+      "உச்ச நீதிமன்றத்தில்": "In Supreme Court",
+      "பல்வந்த்ராய் மேத்தா குழு": "Balwant Rai Mehta Committee",
+      "எல்.எம். சிங்வி குழு": "L.M. Singhvi Committee",
+      "ஜி.வி.கே. ராவ் குழு": "G.V.K. Rao Committee",
+      "வரி வசூலை அதிகரிக்க": "To increase tax collection",
+      "மத்திய அரசை வலுப்படுத்த": "To strengthen Central Govt",
+      "தேர்தல்களைக் குறைக்க": "To reduce elections",
+      "ரங்கராஜன் குழு": "Rangarajan Committee",
+      "சச்சிதானந்த சின்ஹா": "Sachchidananda Sinha",
+      "கிராமப் பஞ்சாயத்துகள் அமைத்தல்": "Organising village panchayats",
+      "குடிமக்களுக்கான பொது சிவில் சட்டம்": "Uniform Civil Code",
+      "இலவச சட்ட உதவி": "Free legal aid",
+      "சுற்றுச்சூழல் பாதுகாப்பு": "Environment protection",
+      "42-வது திருத்தம்": "42nd Amendment",
+      "44-வது திருத்தம்": "44th Amendment",
+      "52-வது திருத்தம்": "52nd Amendment",
+      "86-வது திருத்தம்": "86th Amendment",
+      "பவுலி தவிர்ப்புத் தத்துவம்": "Pauli exclusion principle",
+      "ஹுண்ட் விதி": "Hund's rule",
+      "ஹைசன்பர்க் கொள்கை": "Heisenberg principle",
+      "இரண்டு முறை": "Twice",
+      "நான்கு முறை": "Four times",
+      "தேசிய அவசரநிலையின் போது": "During National Emergency",
+      "மாநில அவசரநிலையின் போது": "During State Emergency",
+      "எப்போதும் குறைக்க முடியாது": "Can never be reduced",
+      "அனந்தசயனம் அய்யங்கார்": "Ananthasayanam Ayyangar",
+      "சுகுமார் சென்": "Sukumar Sen",
+      "நீலம் சஞ்சீவ ரெட்டி": "Neelam Sanjiva Reddy",
+      "பீகார்": "Bihar",
+      "உத்தரப் பிரதேசம்": "Uttar Pradesh",
+      "மேற்கு வங்காளம்": "West Bengal",
+      "தமிழ்நாடு": "Tamil Nadu",
+      "குஜராத்": "Gujarat",
+      "ஆந்திரப் பிரதேசம்": "Andhra Pradesh",
+      "மகாராஷ்டிரா": "Maharashtra",
+      "பி.என். ராவ்": "B.N. Rau",
+      "கே.எம். முன்ஷி": "K.M. Munshi",
+      "சுமார் 2 ஆண்டுகள்": "About 2 years",
+      "4 ஆண்டுகள்": "4 years",
+      "1 ஆண்டு": "1 year",
+      "சொத்துரிமை": "Property right",
+      "தார்மீக உரிமை": "Moral right",
+      "இயற்கை உரிமை": "Natural right",
+      "வேதியியல்": "Chemistry",
+      "உயிரியல்": "Biology",
+      "பொருளாதாரம்": "Economics",
+      "வாக்களிக்கும் உரிமை": "Right to vote",
+      "அரசுப் பணி பெறும் உரிமை": "Right to public office",
+      "தேர்தலில் போட்டியிடும் உரிமை": "Right to contest election",
+      "அரசியலமைப்புத் திருத்தத்தால்": "By constitutional amendment",
+      "குடியரசுத் தலைவர் ஆணையால்": "By Presidential order",
+      "உச்ச நீதிமன்றத் தீர்ப்பால்": "By Supreme Court ruling",
+      "உள்துறை அமைச்சர்": "Home Minister",
+      "15 ஆகஸ்ட் 1947": "15 August 1947",
+      "26 ஜனவரி 1950": "26 January 1950",
+      "26 நவம்பர் 1949": "26 November 1949",
+      "2 அக்டோபர் 1950": "2 October 1950",
+      "இந்திய அரசுச் சட்டம், 1909": "Govt of India Act, 1909",
+      "இந்திய அரசுச் சட்டம், 1919": "Govt of India Act, 1919",
+      "இந்திய அரசுச் சட்டம், 1935": "Govt of India Act, 1935",
+      "இந்திய கவுன்சில் சட்டம், 1861": "Indian Councils Act, 1861",
+      "பிரிவு 14 மற்றும் 15": "Articles 14 and 15",
+      "பிரிவு 19 மற்றும் 22": "Articles 19 and 22",
+      "பிரிவு 25 மற்றும் 28": "Articles 25 and 28",
+      "மாநில சட்டமன்றங்களில்": "In State Legislatures",
+      "அமைச்சரவையில் மட்டும்": "In Cabinet only",
+      "தனி நாணயம்": "Separate currency",
+      "தனி இராணுவம்": "Separate army",
+      "தனி உச்ச நீதிமன்றம்": "Separate Supreme Court",
+      "பிரதமருக்கு": "To Prime Minister",
+      "சபாநாயகருக்கு": "To Speaker",
+      "சொத்து வரி": "Property tax",
+      "தொழில் வரி": "Profession tax",
+      "சுங்க வரி": "Customs duty",
+      "கிராம பஞ்சாயத்து": "Gram Panchayat",
+      "பஞ்சாயத்து சமிதி": "Panchayat Samiti",
+      "கிராம சபை": "Gram Sabha",
+      "61-வது திருத்தம்": "61st Amendment",
+      "சேரர்கள்": "Cheras",
+      "சோழர்கள்": "Cholas",
+      "பல்லவர்கள்": "Pallavas",
+      "ரௌலட் சட்டம், 1919": "Rowlatt Act, 1919",
+      "இந்திய சுதந்திரச் சட்டம், 1947": "Indian Independence Act, 1947",
+      "மின்டோ-மார்லி சீர்திருத்தம், 1909": "Minto-Morley Reforms, 1909",
+      "1 ஜனவரி 1995": "1 January 1995",
+      "24 அக்டோபர் 1945": "24 October 1945",
+      "8 டிசம்பர் 1985": "8 December 1985",
+      "15 ஆகஸ்ட் 1947": "15 August 1947",
+      "10 டிசம்பர் 1948": "10 December 1948",
+      "5 ஜூன் 1972": "5 June 1972",
+      "பொதுத் தேர்தலின் போது": "During general elections",
+      "பட்ஜெட் கூட்டத்தொடரின் போது": "During budget session",
+      "எப்போதும் இல்லை": "Never",
+      "லால் பகதூர் சாஸ்திரி": "Lal Bahadur Shastri",
+      "இந்திரா காந்தி": "Indira Gandhi",
+      "மொரார்ஜி தேசாய்": "Morarji Desai",
+      "ராஜீவ் காந்தி": "Rajiv Gandhi",
+      "சண்டிகர்": "Chandigarh",
+      "லட்சத்தீவு": "Lakshadweep",
+      "டாமன் & டையூ": "Daman & Diu",
+      "நீதிபதி கன்னா": "Justice Khanna",
+      "நீதிபதி பகவதி": "Justice Bhagwati",
+      "நீதிபதி ஹிதயத்துல்லா": "Justice Hidayatullah",
+      "வாரன் ஹேஸ்டிங்ஸ்": "Warren Hastings",
+      "ராபர்ட் கிளைவ்": "Robert Clive",
+      "காரன்வாலிஸ்": "Lord Cornwallis",
+      "வெல்லெஸ்லி": "Lord Wellesley",
+      "அபராதம் மட்டும்": "Fine only",
+      "வேட்புமனு தாக்கல் செய்த நாளிலிருந்து": "From nomination date",
+      "ஆளுநர் அறிவிக்கும் நாளிலிருந்து": "From Governor's notification",
+      "துப்புரவு": "Sanitation",
+      "தெருவிளக்கு பராமரிப்பு": "Street lighting",
+      "குடிநீர் விநியோகம்": "Water supply",
+      "குல்சாரிலால் நந்தா": "Gulzarilal Nanda",
+      "சி.டி. தேஷ்முக்": "C.D. Deshmukh",
+      "பி.சி. மஹலநோபிஸ்": "P.C. Mahalanobis",
+      "வருமான வரி": "Income tax",
+      "அன்பளிப்பு வரி": "Gift tax",
+      "சரோஜினி நாயுடு": "Sarojini Naidu",
+      "சுசேதா கிருபளானி": "Sucheta Kripalani",
+      "நந்தினி சத்பதி": "Nandini Satpathy",
+      "ஜெயலலிதா": "Jayalalithaa",
+      "74-வது திருத்தம்": "74th Amendment",
+      "கல்வி வாரம்": "Education Week",
+      "சுகாதார வாரம்": "Health Week",
+      "சுற்றுச்சூழல் வாரம்": "Environment Week",
+      "வேலை செய்யும் உரிமை": "Right to work",
+      "ஓய்வூதிய உரிமை": "Right to pension",
+      "உச்ச நீதிமன்றத் தீர்ப்பின் மூலம்": "By Supreme Court judgment",
+      "பிரதமர் அறிவிப்பின் மூலம்": "By PM declaration",
+      "ஆளுநர்கள் மாநாட்டின் மூலம்": "By Governors conference",
+      "ஜமீன்தாரி முறை": "Zamindari system",
+      "மஹல்வாரி முறை": "Mahalwari system",
+      "இக்தா முறை": "Iqta system",
+      "71-வது திருத்தம்": "71st Amendment",
+      "கோதுமை": "Wheat",
+      "நெல்": "Rice",
+      "பார்லி": "Barley",
+      "தாதாபாய் நௌரோஜி": "Dadabhai Naoroji",
+      "கோபால கிருஷ்ண கோகலே": "Gopal Krishna Gokhale",
+      "அன்னி பெசன்ட்": "Annie Besant",
+      "மதன் மோகன் மாளவியா": "Madan Mohan Malaviya",
+      "பிரிட்டிஷ் நாடாளுமன்றம்": "British Parliament",
+      "இந்திய நாடாளுமன்றம்": "Indian Parliament",
+      "கவர்னர் ஜெனரல்": "Governor-General",
+      "பிரதமர் முடிவால்": "By PM decision",
+      "உச்ச நீதிமன்ற ஆணையால்": "By SC order",
+      "தலைமை வழக்கறிஞர்": "Attorney General",
+      "சொலிசிட்டர் ஜெனரல்": "Solicitor General",
+      "சட்ட அமைச்சர்": "Law Minister",
+      "அல்லாடி கிருஷ்ணசாமி ஐயர்": "Alladi Krishnaswamy Ayyar",
+      "அமைச்சரவைச் செயலாளர்": "Cabinet Secretary",
+      "உச்ச நீதிமன்றத் தலைமை நீதிபதி": "Chief Justice of Supreme Court",
+      "லிட்டன் பிரபு": "Lord Lytton",
+      "கர்சன் பிரபு": "Lord Curzon",
+      "டல்ஹௌசி பிரபு": "Lord Dalhousie",
+      "நைரோபி": "Nairobi",
+      "கெய்ரோ": "Cairo",
+      "பிரிட்டோரியா": "Pretoria",
+      "டி.டி. கிருஷ்ணமாச்சாரி": "T.T. Krishnamachari",
+      "கன்சர்வேட்டிவ் கட்சி": "Conservative Party",
+      "லிபரல் கட்சி": "Liberal Party",
+      "ஜனநாயகக் கட்சி": "Democratic Party",
+      "அட்டர்னி ஜெனரல்": "Attorney General",
+      "மாவட்ட நீதிபதி": "District Judge",
+      "பாகம் I, பிரிவுகள் 1-4": "Part I, Articles 1-4",
+      "பாகம் II, பிரிவுகள் 5-11": "Part II, Articles 5-11",
+      "பாகம் III, பிரிவுகள் 12-35": "Part III, Articles 12-35",
+      "பாகம் IV, பிரிவுகள் 36-51": "Part IV, Articles 36-51",
+      "பிரிவு 14 மற்றும் 16": "Articles 14 and 16",
+      "பிரிவு 20 மற்றும் 21": "Articles 20 and 21",
+      "பிரிவு 23 மற்றும் 24": "Articles 23 and 24",
+      "வஜீர்": "Wazir",
+      "திவான்": "Diwan",
+      "கொத்வால்": "Kotwal",
+      "நாடாளுமன்ற விவகார அமைச்சர்": "Minister of Parliamentary Affairs",
+      "பங்குச் சந்தை": "Stock market",
+      "காப்பீட்டுத் துறை": "Insurance sector",
+      "வங்கித் துறை": "Banking sector",
+      "நேரு அறிக்கை": "Nehru Report",
+      "கிரிப்ஸ் திட்டம்": "Cripps Plan",
+      "சுவிஸ் அரசியலமைப்பு": "Swiss Constitution",
+      "மாநிலங்களவைக்கு": "To Rajya Sabha",
+      "சரண் சிங்": "Charan Singh",
+      "ஜான் மத்தாய்": "John Matthai",
+      "ஆர்.கே. சண்முகம் செட்டி": "R.K. Shanmukham Chetty",
+      "லியாகத் அலி கான்": "Liaquat Ali Khan",
+      "ஹைதராபாத்": "Hyderabad",
+      "விஜயவாடா": "Vijayawada",
+      "விசாகப்பட்டினம்": "Visakhapatnam",
+      "அசாம்": "Assam",
+      "நாகாலாந்து": "Nagaland",
+      "பண்டித ஜவஹர்லால் நேரு": "Pandit Jawaharlal Nehru",
+      "முகமது அலி ஜின்னா": "Muhammad Ali Jinnah",
+      "ஷௌகத் அலி": "Shaukat Ali",
+      "அபுல் கலாம் ஆசாத்": "Abul Kalam Azad",
+      "முகமது அலி ஜின்னா": "Muhammad Ali Jinnah",
+      "ஜே.பி. கிருபளானி": "J.B. Kripalani",
+      "ஜமீன்தாரி ஒழிப்பு": "Zamindari abolition",
+      "மொழிவாரி மாநிலங்கள்": "Linguistic states",
+      "வகுப்புவாத ஒழிப்பு": "Communalism abolition",
+      "ஜெனீவா": "Geneva",
+      "நியூயார்க்": "New York",
+      "பாரிஸ்": "Paris",
+      "அமெரிக்கப் புரட்சி": "American Revolution",
+      "ரஷ்யப் புரட்சி": "Russian Revolution",
+      "தொழிற்புரட்சி": "Industrial Revolution",
+      "சைமன்": "Simon",
+      "ரௌலட்": "Rowlatt",
+      "கிரிப்ஸ்": "Cripps",
+      "போர் அல்லது வெளிநாட்டு ஆக்கிரமிப்பு காரணமாக": "Due to war or external aggression",
+      "தேர்தல் காரணமாக": "Due to elections",
+      "பட்ஜெட் காரணமாக": "Due to budget",
+      "மக்கள் தொகை கணக்கெடுப்பு காரணமாக": "Due to census",
+      "பஞ்சாப்": "Punjab",
+      "கர்நாடகா": "Karnataka",
+      "கேப் டவுன்": "Cape Town",
+      "ஜோகன்னஸ்பர்க்": "Johannesburg",
+      "டர்பன்": "Durban",
+      "மவுண்ட்பேட்டன் பிரபு": "Lord Mountbatten",
+      "பெதிக் லாரன்ஸ்": "Pethick-Lawrence",
+      "ஸ்டாஃபோர்ட் கிரிப்ஸ்": "Stafford Cripps",
+      "ஏ.வி. அலெக்சாண்டர்": "A.V. Alexander",
+      "கல்வி உரிமை": "Right to Education",
+      "சமத்துவ
